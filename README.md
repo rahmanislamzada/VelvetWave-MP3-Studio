@@ -15,4 +15,4 @@ A modern desktop YouTube MP3 downloader with a Filee-inspired sidebar UI, live a
 ## Run from Source
 ```bash
 pip install -r requirements.txt
-python main.py
+python playlistyukle.py
